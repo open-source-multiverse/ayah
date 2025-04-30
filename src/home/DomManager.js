@@ -12,6 +12,7 @@ export class DomManager {
         this.textAr = document.querySelector('.text-ar') 
         this.textEn = document.querySelector('.text-en')
         this.nextBtn = document.querySelector('.btn-next')
+        
     }
     
     async init() {

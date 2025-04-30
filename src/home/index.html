@@ -6,9 +6,20 @@
     <title></title>
     <link rel="stylesheet" href="app.css">
     <link rel="shortcut icon" href="../icons/icon128.png"  type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
 </head>
 <body>
     <main class="flex flex-col">
+        <div class="salatime">
+        <ul class="salatime-item">
+            <li>Fajr <br><span id="fajr-time"></span></li>
+            <li>Dhuhr <br><span id="dhuhr-time"></span></li>
+            <li>Asr <br><span id="asr-time"></span></li>
+            <li>Maghrib <br><span id="maghrib-time"></span></li>
+            <li>Isha <br><span id="isha-time"></span></li>
+        </ul>
+        </div>
         <div class="text-body flex flex-col">
             <div class="sura-info flex flex-col">
                 <div class="info ar-info flex text-sm">
@@ -24,5 +35,6 @@
         </div>
     </main>
     <script src="./app.js" type="module"></script>
+    <script src="./SalatTime.js" type="module"></script>
 </body>
 </html>
